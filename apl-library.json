@@ -1,0 +1,20 @@
+{
+  "name": "mimesis",
+  "package": "mimesis",
+  "version": "1.0.0",
+  "title": "مكتبة mimesis — توليد بيانات وهمية واقعية للغة APL",
+  "description": "توليد بيانات وهمية واقعية. كلمات عربية للغة APL تلف حزمة mimesis.",
+  "entry": "mimesis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mimesis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mimesis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mimesis"
+}
